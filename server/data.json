@@ -1,0 +1,77 @@
+{
+  "users": [
+    {
+      "id": "b97d24dd-82e1-4b8b-b52d-a9d38ed87f0a",
+      "username": "hafza",
+      "email": "hkj@gmail.com",
+      "password": "$2a$10$GDjsv1ubUhHbG4EtgntjR.v4QKoC.ogV3O4aYndo3PvuPSwyDVrly",
+      "xp": 52,
+      "level": "Novice",
+      "createdAt": "2026-04-27T12:08:03.014Z"
+    }
+  ],
+  "debates": [
+    {
+      "id": "c6cdd983-8862-4440-8698-a57b4db23cd6",
+      "userId": "b97d24dd-82e1-4b8b-b52d-a9d38ed87f0a",
+      "topic": "who is more intelligent men or women",
+      "topicIcon": "💬",
+      "difficulty": "medium",
+      "mode": "formal",
+      "messages": [
+        {
+          "role": "user",
+          "content": "what do you thin who is more intelligent man or women",
+          "timestamp": "2026-04-27T12:08:54.135Z"
+        },
+        {
+          "role": "assistant",
+          "content": "Interesting, but you're conflating two distinct issues. The cause you cite and the effect you describe operate independently. Separating them actually weakens your core argument significantly.",
+          "timestamp": "2026-04-27T12:08:54.137Z"
+        },
+        {
+          "role": "user",
+          "content": "Stronger verbal memory and language skills — women often perform better on verbal fluency, reading, communication, and remembering words or conversations.",
+          "timestamp": "2026-04-27T12:10:17.382Z"
+        },
+        {
+          "role": "assistant",
+          "content": "While you raise a valid point, you're creating a false dichotomy. The real issue is far more nuanced — reducing this complex topic to a simple yes/no ignores the systemic factors at play.",
+          "timestamp": "2026-04-27T12:10:17.383Z"
+        },
+        {
+          "role": "user",
+          "content": "Better multitasking organization in daily life — while research is mixed, women often manage multiple social and practical responsibilities effectively",
+          "timestamp": "2026-04-27T12:10:43.227Z"
+        },
+        {
+          "role": "assistant",
+          "content": "That reasoning contains a logical fallacy — you're appealing to popularity rather than evidence. Something being widely believed doesn't make it true. What's the empirical basis for your claim?",
+          "timestamp": "2026-04-27T12:10:43.229Z"
+        }
+      ],
+      "score": 70,
+      "scoreLogic": 14,
+      "scoreEvidence": 13,
+      "scoreRelevance": 15,
+      "scoreClarity": 14,
+      "scoreStrength": 14,
+      "strengths": [
+        "Maintained a clear position",
+        "Actively engaged with counter-arguments"
+      ],
+      "weaknesses": [
+        "Could add more evidence",
+        "Some logical gaps present"
+      ],
+      "suggestions": [
+        "Use specific statistics",
+        "Anticipate objections in advance"
+      ],
+      "xpGained": 52,
+      "rounds": 3,
+      "completed": true,
+      "createdAt": "2026-04-27T12:08:34.471Z"
+    }
+  ]
+}
