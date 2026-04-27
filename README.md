@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DebateAI — Zero Setup Guide
 
 ## ✅ Requirements (Install ONCE)
@@ -53,3 +54,6 @@ Get a key at: https://console.anthropic.com
 | White screen only | Make sure backend terminal shows "Server started" |
 | Login not working | Make sure BOTH terminals are running |
 
+=======
+# react.js-project
+>>>>>>> 3b0a30847000afe917764123de1b420d44c2a7d5
